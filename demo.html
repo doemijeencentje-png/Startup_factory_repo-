@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Startup Factory Design System - Demo</title>
+  <link rel="stylesheet" href="design-system.css">
+  <style>
+    .demo-section {
+      margin-bottom: var(--spacing-16);
+    }
+
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: var(--spacing-6);
+      margin-top: var(--spacing-6);
+    }
+
+    .color-swatch {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-3);
+      padding: var(--spacing-3);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--color-neutral-200);
+    }
+
+    .color-box {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--color-neutral-200);
+    }
+
+    .demo-header {
+      background: linear-gradient(135deg, var(--color-primary-600) 0%, var(--color-secondary-600) 100%);
+      color: white;
+      padding: var(--spacing-20) 0;
+      margin-bottom: var(--spacing-16);
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="demo-header">
+    <div class="container">
+      <h1 class="heading-1" style="color: white;">Startup Factory</h1>
+      <p class="body-large mt-4" style="color: rgba(255, 255, 255, 0.9);">
+        A modern design system for building beautiful startup applications
+      </p>
+      <div class="flex gap-4 mt-6">
+        <button class="btn btn-primary" style="background: white; color: var(--color-primary-700);">
+          View Components
+        </button>
+        <button class="btn btn-outline" style="border-color: white; color: white;">
+          Documentation
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Typography Section -->
+    <section class="demo-section">
+      <h2 class="heading-2 mb-6">Typography</h2>
+
+      <div class="mb-8">
+        <h1 class="heading-1">Heading 1 - Extra Large</h1>
+        <h2 class="heading-2 mt-4">Heading 2 - Large</h2>
+        <h3 class="heading-3 mt-4">Heading 3 - Medium</h3>
+        <h4 class="heading-4 mt-4">Heading 4 - Regular</h4>
+        <h5 class="heading-5 mt-4">Heading 5 - Small</h5>
+        <h6 class="heading-6 mt-4">Heading 6 - Extra Small</h6>
+      </div>
+
+      <div class="mt-8">
+        <p class="body-large">
+          Large body text for emphasis or lead paragraphs. This text draws attention and provides important context.
+        </p>
+        <p class="body-base mt-4">
+          Regular body text for main content. This is the most common text size you'll use throughout your application for paragraphs and general content.
+        </p>
+        <p class="body-small mt-4">
+          Small body text for secondary content. Use this for less important information or supporting details.
+        </p>
+        <p class="caption mt-4">
+          Caption text for labels, metadata, and timestamps
+        </p>
+      </div>
+    </section>
+
+    <!-- Colors Section -->
+    <section class="demo-section">
+      <h2 class="heading-2 mb-6">Colors</h2>
+
+      <div class="demo-grid">
+        <div class="color-swatch">
+          <div class="color-box" style="background-color: var(--color-primary-600);"></div>
+          <div>
+            <div class="body-small" style="font-weight: var(--font-semibold);">Primary</div>
+            <div class="caption">#0284c7</div>
+          </div>
+        </div>
+
+        <div class="color-swatch">
+          <div class="color-box" style="background-color: var(--color-secondary-600);"></div>
+          <div>
+            <div class="body-small" style="font-weight: var(--font-semibold);">Secondary</div>
+            <div class="caption">#9333ea</div>
+          </div>
+        </div>
+
+        <div class="color-swatch">
+          <div class="color-box" style="background-color: var(--color-success-500);"></div>
+          <div>
+            <div class="body-small" style="font-weight: var(--font-semibold);">Success</div>
+            <div class="caption">#22c55e</div>
+          </div>
+        </div>
+
+        <div class="color-swatch">
+          <div class="color-box" style="background-color: var(--color-warning-500);"></div>
+          <div>
+            <div class="body-small" style="font-weight: var(--font-semibold);">Warning</div>
+            <div class="caption">#f59e0b</div>
+          </div>
+        </div>
+
+        <div class="color-swatch">
+          <div class="color-box" style="background-color: var(--color-error-500);"></div>
+          <div>
+            <div class="body-small" style="font-weight: var(--font-semibold);">Error</div>
+            <div class="caption">#ef4444</div>
+          </div>
+        </div>
+
+        <div class="color-swatch">
+          <div class="color-box" style="background-color: var(--color-neutral-600);"></div>
+          <div>
+            <div class="body-small" style="font-weight: var(--font-semibold);">Neutral</div>
+            <div class="caption">#525252</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buttons Section -->
+    <section class="demo-section">
+      <h2 class="heading-2 mb-6">Buttons</h2>
+
+      <div class="mb-8">
+        <h3 class="heading-5 mb-4">Button Variants</h3>
+        <div class="flex gap-4">
+          <button class="btn btn-primary">Primary</button>
+          <button class="btn btn-secondary">Secondary</button>
+          <button class="btn btn-outline">Outline</button>
+          <button class="btn btn-ghost">Ghost</button>
+          <button class="btn btn-primary" disabled>Disabled</button>
+        </div>
+      </div>
+
+      <div class="mb-8">
+        <h3 class="heading-5 mb-4">Button Sizes</h3>
+        <div class="flex items-center gap-4">
+          <button class="btn btn-primary btn-sm">Small</button>
+          <button class="btn btn-primary">Default</button>
+          <button class="btn btn-primary btn-lg">Large</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cards Section -->
+    <section class="demo-section">
+      <h2 class="heading-2 mb-6">Cards</h2>
+
+      <div class="demo-grid">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Product Launch</h3>
+            <p class="card-description">Plan and execute your product launch strategy</p>
+          </div>
+          <div class="card-content">
+            <p class="body-small">
+              Organize your launch timeline, coordinate with stakeholders, and track progress across all channels.
+            </p>
+          </div>
+          <div class="card-footer">
+            <button class="btn btn-primary">Get Started</button>
+            <button class="btn btn-ghost">Learn More</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Analytics Dashboard</h3>
+            <p class="card-description">Track your key metrics in real-time</p>
+          </div>
+          <div class="card-content">
+            <p class="body-small">
+              Monitor user engagement, conversion rates, and revenue growth with our comprehensive analytics suite.
+            </p>
+          </div>
+          <div class="card-footer">
+            <button class="btn btn-primary">View Dashboard</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Team Collaboration</h3>
+            <p class="card-description">Work together seamlessly</p>
+          </div>
+          <div class="card-content">
+            <p class="body-small">
+              Share files, communicate in real-time, and manage projects with your entire team in one place.
+            </p>
+          </div>
+          <div class="card-footer">
+            <button class="btn btn-outline">Invite Team</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Forms Section -->
+    <section class="demo-section">
+      <h2 class="heading-2 mb-6">Forms</h2>
+
+      <div class="card" style="max-width: 500px;">
+        <div class="card-header">
+          <h3 class="card-title">Sign Up</h3>
+          <p class="card-description">Create your free account</p>
+        </div>
+        <div class="card-content">
+          <form>
+            <div class="mb-4">
+              <label class="label" for="demo-name">Full Name</label>
+              <input
+                type="text"
+                id="demo-name"
+                class="input"
+                placeholder="John Doe"
+              />
+            </div>
+
+            <div class="mb-4">
+              <label class="label" for="demo-email">Email Address</label>
+              <input
+                type="email"
+                id="demo-email"
+                class="input"
+                placeholder="john@example.com"
+              />
+              <span class="input-helper">We'll never share your email with anyone.</span>
+            </div>
+
+            <div class="mb-4">
+              <label class="label" for="demo-password">Password</label>
+              <input
+                type="password"
+                id="demo-password"
+                class="input input-error"
+                placeholder="Enter a strong password"
+              />
+              <span class="input-error-message">Password must be at least 8 characters long.</span>
+            </div>
+
+            <div class="mb-4">
+              <label class="label" for="demo-disabled">Company Name (Optional)</label>
+              <input
+                type="text"
+                id="demo-disabled"
+                class="input"
+                disabled
+                value="Not available in demo"
+              />
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Create Account
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Badges Section -->
+    <section class="demo-section">
+      <h2 class="heading-2 mb-6">Badges</h2>
+
+      <div class="flex gap-3">
+        <span class="badge badge-primary">Primary</span>
+        <span class="badge badge-success">Active</span>
+        <span class="badge badge-warning">Pending</span>
+        <span class="badge badge-error">Urgent</span>
+        <span class="badge badge-neutral">Draft</span>
+      </div>
+
+      <div class="mt-8">
+        <h3 class="heading-5 mb-4">Badge Usage Examples</h3>
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <span class="body-base">Project Status:</span>
+            <span class="badge badge-success">In Progress</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="body-base">Priority Level:</span>
+            <span class="badge badge-error">High</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="body-base">Team Size:</span>
+            <span class="badge badge-primary">12 Members</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alerts Section -->
+    <section class="demo-section">
+      <h2 class="heading-2 mb-6">Alerts</h2>
+
+      <div style="display: flex; flex-direction: column; gap: var(--spacing-4);">
+        <div class="alert alert-success">
+          <div>
+            <strong>Success!</strong> Your changes have been saved successfully.
+          </div>
+        </div>
+
+        <div class="alert alert-warning">
+          <div>
+            <strong>Warning!</strong> Your trial period will expire in 3 days.
+          </div>
+        </div>
+
+        <div class="alert alert-error">
+          <div>
+            <strong>Error!</strong> Unable to process your request. Please try again.
+          </div>
+        </div>
+
+        <div class="alert alert-info">
+          <div>
+            <strong>Info:</strong> New features are now available. Check them out!
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Showcase Section -->
+    <section class="demo-section">
+      <h2 class="heading-2 mb-6 text-center">Why Choose Our Design System?</h2>
+
+      <div class="demo-grid">
+        <div class="card text-center">
+          <div class="card-content">
+            <div style="font-size: var(--text-5xl); margin-bottom: var(--spacing-4);">🎨</div>
+            <h3 class="heading-5 mb-3">Modern Design</h3>
+            <p class="body-small">
+              Clean, contemporary aesthetics that make your product stand out in the market.
+            </p>
+          </div>
+        </div>
+
+        <div class="card text-center">
+          <div class="card-content">
+            <div style="font-size: var(--text-5xl); margin-bottom: var(--spacing-4);">⚡</div>
+            <h3 class="heading-5 mb-3">Lightning Fast</h3>
+            <p class="body-small">
+              Pure CSS implementation with no dependencies. Load fast, perform better.
+            </p>
+          </div>
+        </div>
+
+        <div class="card text-center">
+          <div class="card-content">
+            <div style="font-size: var(--text-5xl); margin-bottom: var(--spacing-4);">📱</div>
+            <h3 class="heading-5 mb-3">Fully Responsive</h3>
+            <p class="body-small">
+              Mobile-first design that looks great on any device, from phones to desktops.
+            </p>
+          </div>
+        </div>
+
+        <div class="card text-center">
+          <div class="card-content">
+            <div style="font-size: var(--text-5xl); margin-bottom: var(--spacing-4);">🎯</div>
+            <h3 class="heading-5 mb-3">Developer Friendly</h3>
+            <p class="body-small">
+              Intuitive class names, comprehensive documentation, and easy customization.
+            </p>
+          </div>
+        </div>
+
+        <div class="card text-center">
+          <div class="card-content">
+            <div style="font-size: var(--text-5xl); margin-bottom: var(--spacing-4);">♿</div>
+            <h3 class="heading-5 mb-3">Accessible</h3>
+            <p class="body-small">
+              Built with accessibility in mind to ensure everyone can use your product.
+            </p>
+          </div>
+        </div>
+
+        <div class="card text-center">
+          <div class="card-content">
+            <div style="font-size: var(--text-5xl); margin-bottom: var(--spacing-4);">🔧</div>
+            <h3 class="heading-5 mb-3">Customizable</h3>
+            <p class="body-small">
+              Easy theming with CSS variables. Make it your own with minimal effort.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="demo-section text-center p-8" style="background: linear-gradient(135deg, var(--color-primary-50) 0%, var(--color-secondary-50) 100%); border-radius: var(--radius-2xl);">
+      <h2 class="heading-2 mb-4">Ready to Build Something Amazing?</h2>
+      <p class="body-large mb-6" style="color: var(--color-neutral-700);">
+        Start using the Startup Factory Design System in your next project.
+      </p>
+      <div class="flex justify-center gap-4">
+        <button class="btn btn-primary btn-lg">Get Started Now</button>
+        <button class="btn btn-outline btn-lg">View on GitHub</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer style="background-color: var(--color-neutral-900); color: var(--color-neutral-100); padding: var(--spacing-16) 0; margin-top: var(--spacing-24);">
+    <div class="container text-center">
+      <p class="body-base mb-2">Startup Factory Design System</p>
+      <p class="caption">Built with care for startups building the future.</p>
+    </div>
+  </footer>
+</body>
+</html>
